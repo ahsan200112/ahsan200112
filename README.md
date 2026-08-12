@@ -12,7 +12,7 @@
 
 ## 💫 About Me
 
-💼 MERN Stack Developer with **1.7+ years of professional experience**
+💼 MERN Stack Developer with **1.9+ years of professional experience**
 
 🚀 Building scalable **SaaS Platforms, eCommerce Systems & POS Applications**
 
